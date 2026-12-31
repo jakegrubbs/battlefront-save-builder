@@ -1,0 +1,6 @@
+# Compromised releases are usually pulled within hours, so wait a week (in minutes).
+minimumReleaseAge: 10080
+# Refuse a version that lost the signed provenance an earlier one had.
+trustPolicy: no-downgrade
+# Exact versions in package.json, so updates happen on purpose.
+savePrefix: ""
